@@ -28,7 +28,7 @@ export function Header() {
           w-full p-3 sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200 text-base
           `}>
             <a
-              href="https://api.whatsapp.com/send?phone=5511977761749&text=Me%20interessei%20pelo%20seu%20trabalho%2C%20vamos%20conversar%20%3F"
+              href="https://www.linkedin.com/in/maxwell-santos-2ab722210/"
               className="bg-button-primary hover:bg-button-primary-h text-white p-2 px-3 rounded-md ml-auto w-fit block cursor-pointer">conversar</a>
 
             <nav className={`-z-10 ${width > 900 && 'absolute inset-0 w-full'} flex items-center justify-center`}>
@@ -77,7 +77,7 @@ function MobileHeader({ open, setOpen }: any) {
           <Link offset={-50} to="budget" className={linkStyle}>orçamento</Link>
         </nav>
         <a
-          href="https://api.whatsapp.com/send?phone=5511977761749&text=Me%20interessei%20pelo%20seu%20trabalho%2C%20vamos%20conversar%20%3F"
+          href="https://www.linkedin.com/in/maxwell-santos-2ab722210/"
           className="bg-[#038bfa] hover:[#0075d4] text-white p-2 px-3 rounded-md w-full text-center block cursor-pointer mt-auto">
           conversar
         </a>
