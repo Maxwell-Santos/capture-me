@@ -10,12 +10,6 @@ export function Footer() {
         <span className="block">
           portfólio: <a href="https://maxwellads.vercel.app" target="_blank" className="underline">maxwellads.vercel.app</a>
         </span>
-        <span className="block">
-          email: <a href="mailto:usuario@example.com" className="underline">usuario@example.com</a>
-        </span>
-        <span className="block">
-          telefone: (00) 00000-0000
-        </span>
         <a
         href="https://www.freepik.com/author/stories"
         target="_blank"
@@ -31,11 +25,6 @@ export function Footer() {
         </div> */}
 
         <div className="social-medias">
-
-          <a href="https://www.instagram.com/usuario_exemplo/" className="media">
-            <img src="./social-icons/insta-icon.svg" alt="icon instagram" width={24}/>
-            <span>@usuario.exemplo</span>
-          </a>
 
           <a href="https://www.linkedin.com/in/maxwell-santos-2ab722210/" className="media">
             <img src="./social-icons/linkedin-icon.svg" alt="icon linkedin" width={24}/>
